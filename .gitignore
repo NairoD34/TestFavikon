@@ -1,0 +1,24 @@
+# dépendances
+node_modules/
+
+# builds
+dist/
+build/
+
+# env
+.env
+.env.*
+
+# logs
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# tests
+coverage/
+
+# éditeurs / OS
+.vscode/
+.DS_Store
+Thumbs.db
